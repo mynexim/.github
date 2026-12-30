@@ -1,4 +1,4 @@
-![Nexim](../assets/sun.jpeg)
+![Nexim](../assets/nexim-banner.png)
 
 # Nexim
 
